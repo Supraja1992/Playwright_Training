@@ -1,6 +1,6 @@
 import { test, expect } from '@playwright/test'
 
-test.describe('Create Token - API Testing', () => {
+test.describe('Create Token - API Testing @smoke', () => {
   const baseUrl = 'https://practice.expandtesting.com'
 
     test('Login as an existing user', async ({ request }) => {

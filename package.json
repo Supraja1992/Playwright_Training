@@ -2,7 +2,9 @@
   "name": "playwright_training",
   "version": "1.0.0",
   "main": "index.js",
-  "scripts": {},
+  "scripts": {
+    "Smoke_Test": "playwright test --grep @smoke"
+},
   "keywords": [],
   "author": "",
   "license": "ISC",
