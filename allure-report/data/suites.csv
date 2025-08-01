@@ -1,0 +1,4 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","6000","Create Order Unique Order - Verify Order @smoke","webkit","Fri Jul 25 21:21:16 IST 2025","passed","Fri Jul 25 21:21:22 IST 2025","","WebOrder_CreateOrder_Calling_Global_Setup.spec.js","",""
+"","8481","Create Order Unique Order - Verify Order @smoke","firefox","Fri Jul 25 21:20:59 IST 2025","passed","Fri Jul 25 21:21:08 IST 2025","","WebOrder_CreateOrder_Calling_Global_Setup.spec.js","",""
+"","7054","Create Order Unique Order - Verify Order @smoke","chromium","Fri Jul 25 21:20:49 IST 2025","passed","Fri Jul 25 21:20:56 IST 2025","","WebOrder_CreateOrder_Calling_Global_Setup.spec.js","",""

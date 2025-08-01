@@ -1,0 +1,21 @@
+{
+  "name": "playwright_training",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@playwright/test": "^1.53.1",
+    "@types/node": "^24.0.3",
+    "allure-playwright": "^3.3.2"
+  },
+  "dependencies": {
+    "csv": "^6.3.11",
+    "dotenv": "^17.2.0",
+    "mysql2": "^3.14.1",
+    "xlsx": "^0.18.5"
+  }
+}

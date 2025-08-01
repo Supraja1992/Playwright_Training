@@ -1,0 +1,28 @@
+Getting Access Token....
+Access Token: 47f0fe263f2c48bea02403d8397a7bcceefe5bb952b340028c2b78ead5750d72
+Creating Note....
+Note Created: {
+  id: '688b3c668a78ec028b3d5482',
+  title: 'Playwright_Notes_API',
+  description: 'Done via API',
+  category: 'Work',
+  completed: false,
+  created_at: '2025-07-31T09:50:30.075Z',
+  updated_at: '2025-07-31T09:50:30.075Z',
+  user_id: '6888e8b29d1b4b0288670345'
+}
+Updated Note: {
+  success: true,
+  status: 200,
+  message: 'Note successfully Updated',
+  data: {
+    id: '688b3c668a78ec028b3d5482',
+    title: 'Playwright_Notes_API_Updated-2',
+    description: 'Done via API_Update-2',
+    category: 'Home',
+    completed: true,
+    created_at: '2025-07-31T09:50:30.075Z',
+    updated_at: '2025-07-31T09:50:30.512Z',
+    user_id: '6888e8b29d1b4b0288670345'
+  }
+}

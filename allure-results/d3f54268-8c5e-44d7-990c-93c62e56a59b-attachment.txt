@@ -1,0 +1,17 @@
+Getting Access Token....
+63e5fa016247490ea68d79e1d1780185f7ae056f1d3043c38e84b2895daac681
+{
+  success: true,
+  status: 200,
+  message: 'Note successfully created',
+  data: {
+    id: '688b78c18a78ec028b3d5ecf',
+    title: 'Note 1',
+    description: 'This is the first note',
+    category: 'Personal',
+    completed: false,
+    created_at: '2025-07-31T14:08:01.109Z',
+    updated_at: '2025-07-31T14:08:01.109Z',
+    user_id: '684a40c49b43ad0288949779'
+  }
+}

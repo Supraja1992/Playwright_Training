@@ -1,0 +1,15 @@
+{
+  success: true,
+  status: 200,
+  message: 'Note successfully created',
+  data: {
+    id: '688b78c18a78ec028b3d5ed3',
+    title: 'Note 2',
+    description: 'This is the second note',
+    category: 'Work',
+    completed: false,
+    created_at: '2025-07-31T14:08:01.574Z',
+    updated_at: '2025-07-31T14:08:01.574Z',
+    user_id: '684a40c49b43ad0288949779'
+  }
+}

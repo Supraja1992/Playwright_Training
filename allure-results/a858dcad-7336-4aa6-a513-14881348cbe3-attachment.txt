@@ -1,0 +1,12 @@
+Getting Access Token....
+9b0a2169fa9343ee922b264b8fc5afb527a281cdec5249e48b987ec397e77d7a
+Deleting all notes...
+Deleted note ID: 688b793d8a78ec028b3d5eea
+Deleted note ID: 688b793d8a78ec028b3d5ee6
+Deleted note ID: 688b793c8a78ec028b3d5ee2
+Deleted note ID: 688b3c668a78ec028b3d5482
+Deleted note ID: 688b2a078a78ec028b3d5397
+Deleted note ID: 688af5d08a78ec028b3d5159
+Deleted note ID: 688af0508a78ec028b3d5135
+Deleted note ID: 688a30628a78ec028b3d33a0
+Deleted note ID: 688a2bb88a78ec028b3d321d

@@ -1,0 +1,10 @@
+Response for test1@abc.com: {
+  success: true,
+  status: 201,
+  message: 'User account created successfully',
+  data: {
+    id: '688c67f7af0022028ac58cd2',
+    name: 'Tester',
+    email: 'test1@abc.com'
+  }
+}
